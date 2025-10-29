@@ -1,0 +1,20 @@
+# チャンネル監視設定ファイル（サンプル）
+#
+# 監視したいVTuberチャンネルをここに追加してください
+# 実際に使用する場合は、このファイルを channels.yaml にコピーして編集してください
+# cp channels.yaml.example channels.yaml
+
+channels:
+  # サンプル1: にじさんじのチャンネル
+  - channel_id: "UCxxxxxxxxxxxxxxxxxxxxxx"
+    name: "Example VTuber Channel 1"
+
+  # サンプル2: ホロライブのチャンネル
+  - channel_id: "UCyyyyyyyyyyyyyyyyyyyyyy"
+    name: "Example VTuber Channel 2"
+
+# チャンネルIDの取得方法：
+# 1. YouTubeでチャンネルページを開く
+# 2. URLから channel_id を取得
+#    例: https://www.youtube.com/channel/UCxxxxxxxxxxxxxxxxxxxxxx
+#    または: https://www.youtube.com/@username の場合は、ページのソースコードから channelId を探す
